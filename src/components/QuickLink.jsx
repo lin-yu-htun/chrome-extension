@@ -17,6 +17,8 @@ const QuickLink = () => {
     return DEFAULT_LINKS;
   });
 
+  const [showForm, setShowForm] = useState(false);
+
   useEffect(() => {
     localStorage.setItem("quick_links", JSON.stringify(links));
   }, [links]);
@@ -46,14 +48,25 @@ const QuickLink = () => {
             <span className="link-name">{link.name} </span>
           </a>
         ))}
-        <button onClick className="link-item">
+        <button
+          onClick={() => setShowForm((prev) => !prev)}
+          className="link-item"
+        >
+          {" "}
           <div className="link-icon">
             <FaPlus className="react-icon-svg" />
           </div>
           <span className="link-name">Add</span>
         </button>
       </div>
-      <QuickLinkForm />
+      {showForm && (
+        <QuickLinkForm
+          onAdd={(newLink) => {
+            setLinks((prevLinks) => [...prevLinks, newLink]);
+          }}
+          onSave={() => setShowForm(false)}
+        />
+      )}
     </div>
   );
 };
