@@ -1,11 +1,14 @@
 const Searchbox = () => {
   return (
-    <form className="search-form" action="hhttps://www.google.com/search">
+    <form
+      className="search-form"
+      action="https://www.google.com/search"
+      method="GET"
+    >
       <input
         type="text"
         name="q"
         autoComplete="off"
-        autoFocus
         placeholder="Search anything"
         className="search-input"
       />

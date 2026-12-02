@@ -281,3 +281,16 @@
   color: #aaa;
   font-size: 14px;
 }
+
+.search-form {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+}
+
+.search-input {
+  position: relative;
+  z-index: 101;
+  pointer-events: auto;
+  cursor: text;
+}

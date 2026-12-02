@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "LunchPad",
+  "version": "1.0",
+  "description": "A custom new tab dashboard built with React.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "48": "spiderman.png"
+  },
+  "permissions": []
+}
